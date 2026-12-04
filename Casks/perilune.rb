@@ -1,6 +1,6 @@
 cask "perilune" do
-  version "0.1.10"
-  sha256 "379161a4b2417b7d040fe08f1d1cbd178b188f689f2c8bcb23170155c1bd59e1"
+  version "0.1.11"
+  sha256 "1d6c4318287dec3837f1b1dd0e3dfa8792480830a73c264b454f766e6e992676"
 
   url "https://github.com/fuyu-myk/perilune/releases/download/v#{version}/Perilune-#{version}-macos-universal.zip"
   name "Perilune"
