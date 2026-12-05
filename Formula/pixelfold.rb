@@ -1,25 +1,25 @@
 class Pixelfold < Formula
   desc "Terminal protein structure viewer and residue interaction network engine"
   homepage "https://github.com/fuyu-myk/pixelfold"
-  version "5.0.0"
+  version "6.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/fuyu-myk/pixelfold/releases/download/v5.0.0/pixelfold-aarch64-apple-darwin.tar.xz"
-      sha256 "bcc8db6de04a57eec0a966e1a56a3a9413400e0edb19386e5f0240958fe5feae"
+      url "https://github.com/fuyu-myk/pixelfold/releases/download/v6.0.0/pixelfold-aarch64-apple-darwin.tar.xz"
+      sha256 "5ae2bfdcccec0fa816c373857bebd69c3c6b2255d7570af0a1f8c43512e29783"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fuyu-myk/pixelfold/releases/download/v5.0.0/pixelfold-x86_64-apple-darwin.tar.xz"
-      sha256 "aab5af3022b23a12d0ba8d647657343609009e68011cc084ed581f7fa69c38ac"
+      url "https://github.com/fuyu-myk/pixelfold/releases/download/v6.0.0/pixelfold-x86_64-apple-darwin.tar.xz"
+      sha256 "90334eaaa1dfcd8fcf32cc720ca3c7c27c4ec27c1a899ea0e94fdbcbaf67c552"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/fuyu-myk/pixelfold/releases/download/v5.0.0/pixelfold-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ab4fa4d44ae5b624927ec4b141b58a3bab4deeb5b851345b970c76e3745382bc"
+      url "https://github.com/fuyu-myk/pixelfold/releases/download/v6.0.0/pixelfold-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b5494d7e8ea2124c1fe608a89c4661b46796772206d849ea460320505d32cb20"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fuyu-myk/pixelfold/releases/download/v5.0.0/pixelfold-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c042df18ef12001e22e922846538eaaa7e90e3e21be0a19523d4488fe149676e"
+      url "https://github.com/fuyu-myk/pixelfold/releases/download/v6.0.0/pixelfold-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "171dd3d60594f088c9ce5bea51ece489a43912d9b9000168d50714d182bf0db8"
     end
   end
   license "MIT"
